@@ -21,9 +21,9 @@ export class EmployeeListComponent implements OnInit {
     },
     {
       "id":2,
-      "firstname":"Chandresh",
-      "lastName":"Tarasariya",
-      "emailId":"Chandresh@gmail.com"
+      "firstname":"Ranjan",
+      "lastName":"Sharma",
+      "emailId":"ranjan@gmail.com"
     }];
 this.getEmployees();
   }
