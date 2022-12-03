@@ -1,0 +1,7 @@
+{
+    "/api/*": {
+        "target": "https://api.reinventing.in",
+        "secure": true,
+        "logLevel": "debug"
+    }
+}
