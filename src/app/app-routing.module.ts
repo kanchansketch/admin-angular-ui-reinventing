@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+import { CodingComponent } from './coding/coding.component';
 import { CresteEmployeeComponent } from './creste-employee/creste-employee.component';
 import { DeleteEmployeeComponent } from './delete-employee/delete-employee.component';
 import { EmployeeDetailsComponent } from './employee-details/employee-details.component';
@@ -16,6 +17,7 @@ const routes: Routes = [
   { path: 'update-employee/:id', component: UpdateEmployeeComponent },
   { path: 'delete-employee/:id', component: DeleteEmployeeComponent },
   { path: 'employee-details/:id', component: EmployeeDetailsComponent },
+  { path: 'code', component: CodingComponent },
   { path: '',redirectTo:'first-component',pathMatch:'full'}
 ];
 

@@ -11,6 +11,7 @@ import { FormsModule } from '@angular/forms';
 import { UpdateEmployeeComponent } from './update-employee/update-employee.component';
 import { DeleteEmployeeComponent } from './delete-employee/delete-employee.component';
 import { EmployeeDetailsComponent } from './employee-details/employee-details.component';
+import { CodingComponent } from './coding/coding.component';
 @NgModule({
   declarations: [
     AppComponent,
@@ -20,7 +21,8 @@ import { EmployeeDetailsComponent } from './employee-details/employee-details.co
     CresteEmployeeComponent,
     UpdateEmployeeComponent,
     DeleteEmployeeComponent,
-    EmployeeDetailsComponent
+    EmployeeDetailsComponent,
+    CodingComponent
   ],
   imports: [
     BrowserModule,
