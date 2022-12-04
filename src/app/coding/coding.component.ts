@@ -10,7 +10,9 @@ import { CompilerResponseDTO } from '../CompilerResponseDTO';
 export class CodingComponent implements OnInit {
   compilerResponseDTO={
     code:"",
-    result:""
+    result:"",
+    inputs:"",
+    language:"java"
   }
   // @Input() public loading = new Array(4);
   constructor(private codeService:CodingServiceService) { }

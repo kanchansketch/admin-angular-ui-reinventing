@@ -1,10 +1,19 @@
 <div>
+    <label for="">Code Here</label><br>
     <textarea [(ngModel)]='compilerResponseDTO.code' rows="15" cols="120" #coding>                             
     </textarea>
 <br>
+    <label for="">Custome Inputs</label><br>
+    <textarea [(ngModel)]='compilerResponseDTO.inputs' rows="3" cols="120" #coding>                             
+    </textarea>
+<br>
+<br>
+    <label for="">Result Here</label>
+    <br>
     <textarea [(ngModel)]='compilerResponseDTO.result' rows="3" cols="120" #coding>                             
     </textarea>
 <br>
+
 <button (click)="run()" >
     Run
 </button>
