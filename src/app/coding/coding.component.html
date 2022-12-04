@@ -1,4 +1,9 @@
-<div>
+<div><br>
+    <select [(ngModel)]='compilerResponseDTO.language'>
+        <option value="java">java</option>
+        <option value="python">python</option>
+        <option value="c">C</option>
+    </select><br><br>
     <label for="">Code Here</label><br>
     <textarea [(ngModel)]='compilerResponseDTO.code' rows="15" cols="120" #coding>                             
     </textarea>

@@ -21,7 +21,7 @@ export class CodingComponent implements OnInit {
   }
 
   run(){
-    console.log(this.compilerResponseDTO.code);
+    console.log(this.compilerResponseDTO);
     this.codeService.runCode(this.compilerResponseDTO).subscribe(data=>{
       this.compilerResponseDTO=data
     });
